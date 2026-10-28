@@ -64,5 +64,124 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Ab180 is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://equityzen.com/company/ab180
+AB180 Inc. is a Seoul, South Korea based marketing technology company and the maker of Airbridge, a mobile measurement partner (MMP) and people-based attribution platform that measures paid and organic acquisition across mobile apps, web, PC, console and CTV in one dashboard. Airbridge exposes a public REST API at api.airbridge.io covering tracking-link creation and management, server-to-server in-app and in-web event ingestion, asynchronous Actuals / Revenue / Active Users / Retention report queries, raw data export, attribution result lookup, self-serve ad-spend and metric upload, and SKAdNetwork conversion-value schema retrieval, alongside eleven first-party SDKs and a hosted, OAuth 2.1 protected Model Context Protocol server at mcp.airbridge.io for agent access to attribution data.
+
+**Areas:** Company · Attribution · Mobile Measurement · Marketing · Analytics · Advertising · Deep Linking · Mobile · Reporting · South Korea · A2A
+
+## Ab180 on APIs.io
+
+Everything profiled for Ab180 is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/ab180/](https://apis.io/providers/ab180/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Airbridge API](https://apis.io/apis/ab180/airbridge-api/) — The Airbridge REST API. Resource-oriented URLs over HTTPS, JSON responses, bearer API-token authentication and RFC 9457 problem+json errors. Covers tracking…
+- [Airbridge MCP Server](https://apis.io/apis/ab180/airbridge-mcp/) — Airbridge's hosted Model Context Protocol server. Streamable HTTP transport at https://mcp.airbridge.io/mcp, protected by OAuth 2.1 with PKCE (S256) and…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### MCP servers (1)
+
+Model Context Protocol servers that expose the API to agents.
+
+- [ab180-mcp.yml](https://apis.io/servers/ab180/ab180-mcp-yml/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Ab180 Authentication](https://apis.io/security/ab180/ab180-authentication/)
+- [Ab180 Domain Security](https://apis.io/security/ab180/ab180-domain-security/)
+- [Ab180 Trust Center](https://apis.io/security/ab180/ab180-trust-center/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Ab180 Scopes](https://apis.io/scopes/ab180/ab180-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Ab180 Plans Pricing](https://apis.io/plans/ab180/ab180-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Ab180 Rate Limits](https://apis.io/rate-limits/ab180/ab180-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.airbridge.io/en)
+- [Documentation](https://help.airbridge.io/en)
+- [Getting started](https://help.airbridge.io/en/developers/sdk-quickstart)
+- [API reference](https://help.airbridge.io/en/references/introduction)
+- [Pricing](https://www.airbridge.io/en/pricing)
+- [Sign up](https://app.airbridge.io/signup?from=gnb&selected_plan=ABR_CORE)
+- [Support](https://help.airbridge.io/en)
+- [Blog](https://www.airbridge.io/en/blog)
+- [Compliance](https://www.airbridge.io/en/information-security)
+- [Terms of service](https://www.airbridge.io/en/terms-of-service)
+- [Privacy policy](https://www.airbridge.io/en/privacy-policy)
+- [GitHub](https://github.com/ab180)
+- [Status](https://status.airbridge.io/)
+
+## API Evangelist rating
+
+**Kin Score 55.2** — strong · rubric 0.25.0 · scored 2026-10-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 75.0 |
+| Contract quality | 0.0 |
+| Contract governance | 18.2 |
+| Operational transparency | 65.8 |
+| Developer ergonomics | 81.0 |
+| Access clarity | 85.5 |
+
+**Agent readiness 37.3** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | documented (partial credit) |
+| Error Semantics | documented (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | yes |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+
+**Regulatory alignment 39.2** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/ab180/](https://apis.io/providers/ab180/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Ab180: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/ab180/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).

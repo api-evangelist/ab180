@@ -101,17 +101,24 @@ The permissions the API asks for.
 
 - [Ab180 Scopes](https://apis.io/scopes/ab180/ab180-scopes/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
 - [Ab180 Plans Pricing](https://apis.io/plans/ab180/ab180-plans-pricing/)
+- [Ab180 Price Estimates](https://apis.io/plans/ab180/ab180-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
 - [Ab180 Rate Limits](https://apis.io/rate-limits/ab180/ab180-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Ab180 Finops](https://apis.io/finops/ab180/ab180-finops/)
 
 ## Where to find this API
 
@@ -133,18 +140,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 55.2** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 52.8** — developing · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
 | Contract quality | 0.0 |
 | Contract governance | 18.2 |
-| Operational transparency | 65.8 |
+| Operational transparency | 61.9 |
 | Developer ergonomics | 81.0 |
-| Access clarity | 85.5 |
+| Access clarity | 80.9 |
 
-**Agent readiness 37.3** — agent-ready
+**Agent readiness 36.9** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -169,8 +176,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
 
-**Regulatory alignment 39.2** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 33.3** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/ab180/](https://apis.io/providers/ab180/).
 
